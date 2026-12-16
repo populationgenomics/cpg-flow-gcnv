@@ -91,6 +91,7 @@ ignore = [
     "Q000", # Single quotes found but double quotes preferred
     "PLR0913", # Too many arguments in function (> 5)
     "Q003",
+    "G004",  # logging message uses f-string
 ]
 
 
@@ -105,6 +106,7 @@ hail = ["hail"]
 # suppress the ARG002 "Unused method argument" warning in the stages.py file
 ## - we don't need generic cpg-flow arguments for every Stage, but need to fit the required method signature
 "src/cpg_gcnv/stages.py" = ["ARG002"]
+"test/*" = ["S101"]
 
 [tool.bumpversion]
 current_version = "0.1.11"

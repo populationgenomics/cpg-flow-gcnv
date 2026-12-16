@@ -1,9 +1,6 @@
 """Metamist-shaped fixtures shared by the sample sheet and stub-run tests. Metamist is never contacted."""
 
-from dataclasses import dataclass
 from pathlib import Path
-
-import pytest
 
 PROJECT = 'ds'  # the analysis dataset
 OTHER = 'other'  # a second dataset, so runs span two

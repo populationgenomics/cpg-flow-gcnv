@@ -35,6 +35,7 @@ from cpg_utils import to_path
 # a functools.cache decorated existence checker, running one query per directory
 from cpg_utils.existence_checks import exists
 from cpg_utils.metamist_registration import create_new
+
 from metamist.graphql import gql, query
 
 ANALYSIS_TYPE = 'gcnv_cohort_vcf'

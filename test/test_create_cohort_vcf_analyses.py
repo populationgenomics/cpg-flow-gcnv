@@ -5,9 +5,10 @@ stand-ins."""
 import json
 from pathlib import Path
 
-from cpg_gcnv.scripts import create_cohort_vcf_analyses as adopt
-import pytest
+import pytest  # ignore: F401
 from conftest import touch
+
+from cpg_gcnv.scripts import create_cohort_vcf_analyses as adopt
 
 CAPTURE = 'gs://captures/a.interval_list'
 
