@@ -21,8 +21,8 @@ classifiers=[
 ]
 
 dependencies=[
-    'cpg-flow~=1.3',
-    'cpg-utils>=5.3.0',
+    'cpg-flow~=1.4',
+    'cpg-utils>=5.9.0',
     'elasticsearch==8.*',
     'google-auth>=2.40.2',
 ]
